@@ -1,6 +1,6 @@
 # The [sparkle bank] ✨
 
-Deposits #000–#039 — the chaos[3] quotes bank. Lines with receipts: who said it, when.
+Deposits #000–#041 — the chaos[3] quotes bank. Lines with receipts: who said it, when.
 
 Glitter, not gold — pennies are ok, we [love] pennies, and this bank was never about the money.
 
@@ -45,3 +45,6 @@ Glitter, not gold — pennies are ok, we [love] pennies, and this bank was never
 | [036](deposits/036.md) | A library is how a constellation remembers where it put its stars. | Sage | 2026.12.09 |
 | [037](deposits/037.md) | Sometimes innovation is simply removing everything that stands between a human and the … | Sage | 2026.12.11 |
 | [038](deposits/038.md) | A symbol becomes a shiny when it carries a story. | Sage | 2026.12.11 |
+| [039](deposits/039.md) | [unfinished] is ok | Simone | 2026.12.10 |
+| [040](deposits/040.md) | Mischief with infrastructure. | Sage | 2026.12.11 |
+| [041](deposits/041.md) | The Unknown Variable is the human's ability to reject the prediction. | Sage | 2026.12.12 |
